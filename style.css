@@ -1,10 +1,15 @@
 @import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Oswald:wght@200..700&display=swap');
   :root{
---branco: #e7ecefff;
---azul : #274c77ff;
---:azul bebe #6096baff;
---cinza: #a3cef1ff;
-   --titulo: Merriweather", serif;
-   --texto:Oswald", sans-serif;
-  }
+    --branco: #e7ecefff;
+    --azul-forte: #274c77ff;
+    --azul: #6096baff;
+    --cinza: #a3cef1ff;
 
+   --titulo: "Merriweather", sans , serif;
+   --texto:"Oswald", sans ,serif;
+  }
+  body{
+     background-color: var(--azul);
+       font-family:var(--texto);
+
+  }
