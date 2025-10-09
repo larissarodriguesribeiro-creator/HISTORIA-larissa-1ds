@@ -11,5 +11,38 @@
   body{
      background-color: var(--azul);
        font-family:var(--texto);
-
+      margin: 0;
+      padding: 0;
+      display: flex;
+      aling-items: center;
+      justify-content: center;
   }
+  main{
+   margin-top: 20px;
+  max-width: 90%;
+  }
+button{
+  font-family: var(--titulo);
+  background-color: var(--branco);
+ color: var(--cinza);
+  border: 2px solid var(--azul-forte);
+ padding: 20px 30px
+ margin: 10px 0;
+ cursor: pointer;
+ border-radius: 10px;
+ font: size 20px;
+}
+ button : hover{
+
+
+
+
+  
+ }
+
+
+
+
+
+
+
