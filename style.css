@@ -27,21 +27,23 @@ button{
  color: var(--cinza);
   border: 2px solid var(--azul-forte);
  padding: 20px 30px
- margin: 10px 0;
+ margin 10px 0;
  cursor: pointer;
  border-radius: 10px;
  font: size 20px;
 }
- button : hover{
-
-
-
-
-  
+ button  hover{
+   background-color: var(--branco);
+   color var (azul-forte);
+   transition: 0.5s
  }
-
-
-
+.passo{
+  font-size: 24px;
+  display: nome;
+}
+ .passo.ativo{
+    display: block;
+ }
 
 
 
